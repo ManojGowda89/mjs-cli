@@ -1,0 +1,12 @@
+{
+  "name": "create-mjs-app",
+  "version": "1.0.0",
+  "bin": {
+    "create-mjs": "./index.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "fs-extra": "^11.1.1",
+    "inquirer": "^9.2.6"
+  }
+}
